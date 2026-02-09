@@ -1,0 +1,5 @@
+Chuleta,30,8000.0,proteinas
+Camaron,45,9000.0,proteinas
+Lomo,20,13000.0,proteinas
+Pepsi,48,1000.0,bebidas
+Aceite,5,1300.0,abarrotes
